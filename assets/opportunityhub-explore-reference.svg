@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1120" viewBox="0 0 800 1120">
+  <rect width="800" height="1120" fill="#dce5f3"/>
+  <rect x="55" y="24" width="690" height="1070" rx="42" fill="#ffffff"/>
+  <rect x="300" y="42" width="200" height="18" rx="9" fill="#0a1628"/>
+  <text x="88" y="104" font-family="Arial" font-size="24" font-weight="800" fill="#0a1628">Opportunity<tspan fill="#d6336c">Hub</tspan></text>
+  <circle cx="705" cy="95" r="20" fill="#d9f8ef"/><text x="705" y="102" text-anchor="middle" font-family="Arial" font-size="16" fill="#0f766e">P</text>
+  <rect x="78" y="135" width="644" height="235" rx="24" fill="#f3efff" stroke="#cfd9e8"/>
+  <rect x="98" y="154" width="196" height="28" rx="14" fill="#d9f8ef"/><text x="196" y="173" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#0f766e">18 opportunities · Synced</text>
+  <rect x="602" y="150" width="96" height="34" rx="17" fill="#fff" stroke="#cfd9e8"/><text x="650" y="172" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#4338ca">Refresh</text>
+  <text x="98" y="238" font-family="Arial" font-size="30" font-weight="800" fill="#0a1628">Welcome back, Panav</text>
+  <text x="98" y="268" font-family="Arial" font-size="15" fill="#5a6a82">Start with what is relevant to you.</text>
+  <rect x="98" y="291" width="604" height="54" rx="14" fill="#fff" stroke="#cfd9e8"/><text x="120" y="325" font-family="Arial" font-size="14" fill="#77869a">Search opportunities, organisations, or tags</text>
+  <text x="78" y="414" font-family="Arial" font-size="11" font-weight="800" letter-spacing="1.5" fill="#5a6a82">BROWSE BY CATEGORY</text>
+  <rect x="78" y="432" width="88" height="38" rx="19" fill="#d6336c"/><text x="122" y="457" text-anchor="middle" font-family="Arial" font-size="13" font-weight="800" fill="#fff">All (18)</text>
+  <rect x="176" y="432" width="140" height="38" rx="19" fill="#fff" stroke="#cfd9e8"/><text x="246" y="457" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#0a1628">Scholarships</text>
+  <rect x="326" y="432" width="126" height="38" rx="19" fill="#fff" stroke="#cfd9e8"/><text x="389" y="457" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#0a1628">Internships</text>
+  <rect x="78" y="488" width="152" height="36" rx="18" fill="#d9f8ef"/><text x="154" y="511" text-anchor="middle" font-family="Arial" font-size="12" font-weight="800" fill="#0f766e">For UG / College</text>
+  <rect x="240" y="488" width="102" height="36" rx="18" fill="#4338ca"/><text x="291" y="511" text-anchor="middle" font-family="Arial" font-size="12" font-weight="800" fill="#fff">Featured</text>
+  <text x="78" y="586" font-family="Arial" font-size="24" font-weight="800" fill="#0a1628">✓  Picked for you</text>
+  <text x="634" y="586" font-family="Arial" font-size="13" font-weight="800" fill="#0f766e">View all →</text>
+  <text x="78" y="615" font-family="Arial" font-size="14" fill="#5a6a82">Matches your saved eligibility profile.</text>
+  <rect x="78" y="638" width="644" height="185" rx="20" fill="#fff" stroke="#cfd9e8"/><rect x="78" y="638" width="644" height="5" rx="2" fill="#0f766e"/>
+  <rect x="100" y="660" width="86" height="26" rx="13" fill="#d9f8ef"/><text x="143" y="678" text-anchor="middle" font-family="Arial" font-size="11" font-weight="800" fill="#0f766e">Research</text>
+  <rect x="580" y="660" width="116" height="26" rx="13" fill="#e7fbf6"/><text x="638" y="678" text-anchor="middle" font-family="Arial" font-size="11" font-weight="800" fill="#0f766e">48 days left</text>
+  <text x="100" y="726" font-family="Arial" font-size="20" font-weight="800" fill="#0a1628">IIT Summer Research Fellowship</text>
+  <text x="100" y="755" font-family="Arial" font-size="14" fill="#5a6a82">IIT &amp; IASc Bengaluru</text>
+  <text x="100" y="788" font-family="Arial" font-size="13" fill="#0a1628">UG / PG Science &amp; Engineering  ·  ₹12,500/month</text>
+  <rect x="100" y="0" width="0" height="0" fill="none"/>
+  <rect x="100" y="0" width="0" height="0" fill="none"/>
+  <text x="78" y="888" font-family="Arial" font-size="24" font-weight="800" fill="#0a1628">◷  Closing soon</text>
+  <text x="635" y="888" font-family="Arial" font-size="13" font-weight="800" fill="#d6336c">View all →</text>
+  <rect x="78" y="912" width="644" height="105" rx="20" fill="#fff" stroke="#cfd9e8"/><rect x="78" y="912" width="644" height="5" rx="2" fill="#d6336c"/>
+  <text x="100" y="955" font-family="Arial" font-size="18" font-weight="800" fill="#0a1628">Smart India Innovation Sprint</text>
+  <text x="100" y="984" font-family="Arial" font-size="14" fill="#5a6a82">AICTE × Ministry of Education</text>
+  <rect x="570" y="939" width="126" height="28" rx="14" fill="#ffe8e1"/><text x="633" y="958" text-anchor="middle" font-family="Arial" font-size="11" font-weight="800" fill="#d6336c">4 days left</text>
+  <rect x="55" y="1037" width="690" height="57" rx="0" fill="#fff" stroke="#cfd9e8"/>
+  <text x="190" y="1072" text-anchor="middle" font-family="Arial" font-size="14" font-weight="800" fill="#d6336c">Explore</text>
+  <circle cx="400" cy="1065" r="22" fill="#d6336c"/><text x="400" y="1072" text-anchor="middle" font-family="Arial" font-size="23" font-weight="800" fill="#fff">+</text>
+  <text x="611" y="1072" text-anchor="middle" font-family="Arial" font-size="14" font-weight="700" fill="#5a6a82">Saved</text>
+</svg>
