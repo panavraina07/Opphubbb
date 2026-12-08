@@ -1,0 +1,22 @@
+name: Daily Opportunity Auto-Scraper
+
+on:
+  schedule:
+    # Runs every day at 00:30 UTC (06:00 AM IST)
+    - cron: '30 0 * * *'
+  workflow_dispatch:
+
+jobs:
+  scrape-and-sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - name: Scrape live opportunities into Supabase
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: node scripts/auto-scrape.mjs
